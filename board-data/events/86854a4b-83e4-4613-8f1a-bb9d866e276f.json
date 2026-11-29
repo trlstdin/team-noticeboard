@@ -1,0 +1,32 @@
+{
+  "id": "86854a4b-83e4-4613-8f1a-bb9d866e276f",
+  "seq": 1591,
+  "time": "2026-11-29T02:20:11.328Z",
+  "actor": "trlstdin",
+  "actorId": "github:215798043",
+  "editor": "github:215798043",
+  "action": "task.save",
+  "repoId": "7d22d89f-9eac-410c-9b29-27f52e26d63c",
+  "visibility": "public",
+  "detail": {
+    "historyNumber": 125,
+    "repositoryUrl": "",
+    "personalRepositoryUrl": "",
+    "id": "837682bc-2b91-4e7b-b1b9-e729fbd3479f",
+    "repoId": "7d22d89f-9eac-410c-9b29-27f52e26d63c",
+    "title": "虚拟机稳定出卡死的bug",
+    "body": "没有重装系统的虚拟机稳定出现卡死的bug，据说重装了也有，卡死了右上角也没用，，目前虚拟机卡死老是没有日志cpu瞬间占满100%，限制到95有用还是加cpu核数？卡死的原理是？",
+    "proposer": "trlstdin",
+    "assignee": "",
+    "host": "",
+    "finisher": "",
+    "column": 1,
+    "rank": -1795162976711,
+    "createdAt": "2026-11-20T08:22:56.711Z",
+    "updatedAt": "2026-11-29T02:20:11.328Z",
+    "proposerId": 215798043,
+    "assigneeId": null
+  },
+  "previousHash": "f44695ebcc9763d19c226064fd46e71ee074a3cf781fa3cfb3d79feff5fc7156",
+  "hash": "726634989b3082a593b7edd1c55db6e96c65238a2eefe821931b8a55142b612f"
+}

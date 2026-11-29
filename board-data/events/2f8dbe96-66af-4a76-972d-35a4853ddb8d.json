@@ -1,0 +1,32 @@
+{
+  "id": "2f8dbe96-66af-4a76-972d-35a4853ddb8d",
+  "seq": 1596,
+  "time": "2026-11-29T02:35:39.687Z",
+  "actor": "trlstdin",
+  "actorId": "github:215798043",
+  "editor": "github:215798043",
+  "action": "task.save",
+  "repoId": "7d22d89f-9eac-410c-9b29-27f52e26d63c",
+  "visibility": "public",
+  "detail": {
+    "historyNumber": 112,
+    "repositoryUrl": "",
+    "personalRepositoryUrl": "",
+    "id": "633af0dc-93b5-457e-9185-e4ca298e0228",
+    "repoId": "7d22d89f-9eac-410c-9b29-27f52e26d63c",
+    "title": "李的电脑部署统一独立盘单文件",
+    "body": "需达到开箱即用的水平，初始化的时候删掉写锁不就好了，不允许过程中有临时操作和临时修改，必须初始化也在启动里面，倒不是非要编译进去，串在启动脚本也行，但初始化的启动脚本必须自动运行，初始化除了点一下挂载不允许任何手动操作",
+    "proposer": "trlstdin",
+    "assignee": "",
+    "host": "",
+    "finisher": "",
+    "column": 5,
+    "rank": -1794461412673,
+    "createdAt": "2026-11-12T05:30:12.673Z",
+    "updatedAt": "2026-11-29T02:35:39.687Z",
+    "proposerId": 215798043,
+    "assigneeId": null
+  },
+  "previousHash": "b2bbca44cd6c0fff7b55fd9fae6fea7c3c1abb507a5cfb0ecdd85979dcca1c69",
+  "hash": "34957928d50bdf65d0db27e5e4cbc5eac01bb08f9b8036ee94cc2ad39502329e"
+}

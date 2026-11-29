@@ -1,6 +1,6 @@
 {
   "points": null,
-  "version": 1587,
+  "version": 1614,
   "columns": [
     "待开发",
     "修复",
@@ -471,14 +471,14 @@
     "githubLogin": null,
     "githubId": null
   },
-  "historyCount": 1587,
+  "historyCount": 1614,
   "storage": {
     "shared": true,
     "github": true,
     "repository": "https://github.com/trlstdin/team-noticeboard",
-    "committedVersion": 1574,
-    "commit": "03d8a8642c854fd8ef2466f3417bf6297bf5f86a",
-    "pending": 13
+    "committedVersion": 1587,
+    "commit": "6bb7c66aa327a9c5326ad566ad6435c7e5208c6a",
+    "pending": 27
   },
-  "snapshotAt": "2026-11-29T02:18:13.760Z"
+  "snapshotAt": "2026-11-29T10:32:07.442Z"
 }

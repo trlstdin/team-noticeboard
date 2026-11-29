@@ -1,0 +1,17 @@
+{
+  "id": "aa474f39-690b-4a88-9cd2-a247e86eb167",
+  "seq": 1610,
+  "time": "2026-11-29T03:52:59.766Z",
+  "actor": "trlstdin",
+  "actorId": "github:215798043",
+  "editor": "github:215798043",
+  "action": "task.pin",
+  "repoId": "7d22d89f-9eac-410c-9b29-27f52e26d63c",
+  "visibility": "public",
+  "detail": {
+    "id": "5abb4eb9-8372-4068-9eae-ee3fcdeb741e",
+    "pinned": false
+  },
+  "previousHash": "8267c41ccbd7e07ac9185c72f67c2f5a1831f0262230789005b516817f7fa6e7",
+  "hash": "13b253917b305918a1802539bc35f522bf19e5de928dd6bd8f774697880a8179"
+}

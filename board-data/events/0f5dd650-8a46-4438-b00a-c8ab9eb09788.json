@@ -1,0 +1,32 @@
+{
+  "id": "0f5dd650-8a46-4438-b00a-c8ab9eb09788",
+  "seq": 1594,
+  "time": "2026-11-29T02:33:57.806Z",
+  "actor": "trlstdin",
+  "actorId": "github:215798043",
+  "editor": "github:215798043",
+  "action": "task.save",
+  "repoId": "7d22d89f-9eac-410c-9b29-27f52e26d63c",
+  "visibility": "public",
+  "detail": {
+    "historyNumber": 136,
+    "repositoryUrl": "",
+    "personalRepositoryUrl": "",
+    "id": "c0689549-73ef-47cb-94f6-92ae34ee53a7",
+    "repoId": "7d22d89f-9eac-410c-9b29-27f52e26d63c",
+    "title": "6.0手机通用版",
+    "body": "看换中继放不方便，主要解决再不能谷歌框架的国产手机上运行，在6.0的复制按钮旁边加一个快捷复制按钮，复制出来是：禁止提问，连不上不准停下，用（具体版本号）分支连接：（实际配对码）",
+    "proposer": "trlstdin",
+    "assignee": "",
+    "host": "",
+    "finisher": "",
+    "column": 2,
+    "rank": -673181214869.875,
+    "createdAt": "2026-11-27T06:11:46.282Z",
+    "updatedAt": "2026-11-29T02:33:57.806Z",
+    "proposerId": 215798043,
+    "assigneeId": null
+  },
+  "previousHash": "23fc9fdd53584303179328067c0c1aec84a8257edb18bb6e58ca433fd616f75f",
+  "hash": "26df27455c8defd5fcde2a773d07ee7e46a336dbdb154659d6dff2d81d2ca5e0"
+}

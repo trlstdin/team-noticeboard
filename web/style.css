@@ -120,3 +120,11 @@ button:active{filter:brightness(1.25)}
 #prompt-fields .prompt-row{display:grid;grid-template-columns:minmax(80px,1fr) minmax(0,3fr) auto;gap:8px;align-items:center}
 #prompt-fields textarea{min-height:0;height:42px;resize:none;white-space:pre;overflow:hidden;text-overflow:ellipsis;line-height:20px}
 #prompt-fields input{min-width:0;text-overflow:ellipsis}
+
+/* Optional fixed four-group viewport; ordinary project layout stays intact. */
+#board.four-group-view .column-projects{display:grid;grid-template-columns:minmax(0,1fr);grid-auto-rows:calc((100% - 24px)/4);gap:8px;height:max(280px,calc(100dvh - 280px));min-height:0;flex:none;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y proximity;scrollbar-gutter:stable}
+#board.four-group-view .column-projects>.project-shell,#board.four-group-view .project-group-placeholder{display:flex;flex-direction:column;min-height:0;margin:0;overflow:hidden;scroll-snap-align:start;border:1px solid var(--line);border-radius:8px}
+#board.four-group-view .project-heading{flex:none;min-width:0}
+#board.four-group-view .project-toggle{min-width:0;white-space:normal;overflow-wrap:anywhere}
+#board.four-group-view .column-body{min-height:0;flex:1;overflow-y:auto;overflow-x:hidden}
+#board.four-group-view .project-group-placeholder{justify-content:center}

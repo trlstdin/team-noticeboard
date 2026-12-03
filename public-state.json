@@ -1,6 +1,6 @@
 {
   "points": null,
-  "version": 1626,
+  "version": 1647,
   "columns": [
     "待开发",
     "修复",
@@ -73,7 +73,7 @@
       "repositoryUrl": "https://github.com/trlstdin/team-noticeboard",
       "personalRepositoryUrl": "",
       "historyNumber": 37,
-      "columnNumber": 22
+      "columnNumber": 23
     },
     {
       "id": "ced12345-5ac5-4ad4-ad74-d4a10b3ac2b3",
@@ -91,7 +91,7 @@
       "repositoryUrl": "",
       "personalRepositoryUrl": "",
       "historyNumber": 49,
-      "columnNumber": 21
+      "columnNumber": 22
     },
     {
       "id": "044fa874-d239-47f1-a241-0d766f72c314",
@@ -109,7 +109,7 @@
       "repositoryUrl": "",
       "personalRepositoryUrl": "",
       "historyNumber": 52,
-      "columnNumber": 20
+      "columnNumber": 21
     },
     {
       "id": "bc7bba55-4ab5-4679-8e5d-ad946ed3ec42",
@@ -127,7 +127,7 @@
       "repositoryUrl": "https://github.com/alistrode/ssh-relay-5.9",
       "personalRepositoryUrl": "https://github.com/trlstdin/rororororo/tree/5.9",
       "historyNumber": 53,
-      "columnNumber": 19
+      "columnNumber": 20
     },
     {
       "id": "9a457c7d-6910-4005-be20-a39ad2aa5bb5",
@@ -145,7 +145,53 @@
       "repositoryUrl": "https://github.com/alistrode/file-bridge",
       "personalRepositoryUrl": "https://github.com/trlstdin/rororororo/tree/projects/file-bridge",
       "historyNumber": 54,
-      "columnNumber": 18
+      "columnNumber": 19
+    },
+    {
+      "historyNumber": 76,
+      "repositoryUrl": "",
+      "personalRepositoryUrl": "",
+      "id": "7eb4a0dd-44a9-45ec-ad56-913583966043",
+      "repoId": "7d22d89f-9eac-410c-9b29-27f52e26d63c",
+      "title": "ssh连接目前缺少浏览器控制",
+      "body": "随便加一个先进的浏览器控制和coputer use 就行",
+      "proposer": "主管链接",
+      "assignee": "",
+      "host": "",
+      "finisher": "trlstdin",
+      "column": 4,
+      "rank": -1794229668340,
+      "createdAt": "2026-11-09T11:05:16.084Z",
+      "updatedAt": "2026-12-03T07:12:15.135Z",
+      "revision": 5,
+      "pinned": false,
+      "fieldWriters": {
+        "pinned": {
+          "github:215798043": {
+            "seq": 1512,
+            "revision": 3
+          }
+        },
+        "column": {
+          "github:215798043": {
+            "seq": 1636,
+            "revision": 5
+          }
+        },
+        "rank": {
+          "github:215798043": {
+            "seq": 1636,
+            "revision": 5
+          }
+        },
+        "finisher": {
+          "github:215798043": {
+            "seq": 1636,
+            "revision": 5
+          }
+        }
+      },
+      "columnNumber": 1
     },
     {
       "historyNumber": 77,
@@ -163,7 +209,7 @@
       "rank": -1794222613121,
       "createdAt": "2026-11-09T11:10:13.121Z",
       "updatedAt": "2026-11-09T13:09:28.191Z",
-      "columnNumber": 17
+      "columnNumber": 18
     },
     {
       "historyNumber": 78,
@@ -181,7 +227,7 @@
       "rank": -1794222616095,
       "createdAt": "2026-11-09T11:10:16.095Z",
       "updatedAt": "2026-11-09T13:09:24.619Z",
-      "columnNumber": 16
+      "columnNumber": 17
     },
     {
       "historyNumber": 79,
@@ -199,7 +245,7 @@
       "rank": -1794222617185,
       "createdAt": "2026-11-09T11:10:17.185Z",
       "updatedAt": "2026-11-09T13:18:34.198Z",
-      "columnNumber": 15
+      "columnNumber": 16
     },
     {
       "historyNumber": 80,
@@ -217,7 +263,7 @@
       "rank": -1794222618253,
       "createdAt": "2026-11-09T11:10:18.253Z",
       "updatedAt": "2026-11-09T13:09:30.562Z",
-      "columnNumber": 14
+      "columnNumber": 15
     },
     {
       "historyNumber": 81,
@@ -235,7 +281,7 @@
       "rank": -1794222619305,
       "createdAt": "2026-11-09T11:10:19.305Z",
       "updatedAt": "2026-11-09T13:09:33.210Z",
-      "columnNumber": 13
+      "columnNumber": 14
     },
     {
       "historyNumber": 84,
@@ -253,7 +299,7 @@
       "rank": -1794222628247,
       "createdAt": "2026-11-09T11:10:28.247Z",
       "updatedAt": "2026-11-09T13:09:34.306Z",
-      "columnNumber": 12
+      "columnNumber": 13
     },
     {
       "historyNumber": 96,
@@ -271,7 +317,7 @@
       "rank": -1794229646108,
       "createdAt": "2026-11-09T13:07:26.108Z",
       "updatedAt": "2026-11-09T13:09:43.287Z",
-      "columnNumber": 11
+      "columnNumber": 12
     },
     {
       "historyNumber": 97,
@@ -289,7 +335,7 @@
       "rank": -1794229647521,
       "createdAt": "2026-11-09T13:07:27.521Z",
       "updatedAt": "2026-11-09T13:09:41.145Z",
-      "columnNumber": 10
+      "columnNumber": 11
     },
     {
       "historyNumber": 98,
@@ -307,7 +353,7 @@
       "rank": -1794229649085,
       "createdAt": "2026-11-09T13:07:29.085Z",
       "updatedAt": "2026-11-09T13:09:36.719Z",
-      "columnNumber": 9
+      "columnNumber": 10
     },
     {
       "historyNumber": 99,
@@ -325,7 +371,7 @@
       "rank": -1794229650455,
       "createdAt": "2026-11-09T13:07:30.455Z",
       "updatedAt": "2026-11-09T13:09:40.122Z",
-      "columnNumber": 8
+      "columnNumber": 9
     },
     {
       "historyNumber": 100,
@@ -343,7 +389,7 @@
       "rank": -1794229652871,
       "createdAt": "2026-11-09T13:07:32.871Z",
       "updatedAt": "2026-11-09T13:09:35.513Z",
-      "columnNumber": 7
+      "columnNumber": 8
     },
     {
       "historyNumber": 101,
@@ -361,7 +407,7 @@
       "rank": -1794229654156,
       "createdAt": "2026-11-09T13:07:34.156Z",
       "updatedAt": "2026-11-09T13:09:37.770Z",
-      "columnNumber": 6
+      "columnNumber": 7
     },
     {
       "historyNumber": 102,
@@ -379,7 +425,7 @@
       "rank": -1794229660997,
       "createdAt": "2026-11-09T13:07:40.997Z",
       "updatedAt": "2026-11-09T13:09:21.656Z",
-      "columnNumber": 5
+      "columnNumber": 6
     },
     {
       "historyNumber": 103,
@@ -397,7 +443,7 @@
       "rank": -1794229663231,
       "createdAt": "2026-11-09T13:07:43.231Z",
       "updatedAt": "2026-11-09T13:09:31.868Z",
-      "columnNumber": 4
+      "columnNumber": 5
     },
     {
       "historyNumber": 104,
@@ -415,7 +461,7 @@
       "rank": -1794229664175,
       "createdAt": "2026-11-09T13:07:44.175Z",
       "updatedAt": "2026-11-09T13:09:42.110Z",
-      "columnNumber": 3
+      "columnNumber": 4
     },
     {
       "historyNumber": 105,
@@ -433,7 +479,7 @@
       "rank": -1794229666302,
       "createdAt": "2026-11-09T13:07:46.302Z",
       "updatedAt": "2026-11-09T13:17:42.178Z",
-      "columnNumber": 2
+      "columnNumber": 3
     },
     {
       "historyNumber": 106,
@@ -451,7 +497,7 @@
       "rank": -1794229667316,
       "createdAt": "2026-11-09T13:07:47.316Z",
       "updatedAt": "2026-11-09T13:17:22.365Z",
-      "columnNumber": 1
+      "columnNumber": 2
     }
   ],
   "accounts": [],
@@ -471,14 +517,14 @@
     "githubLogin": null,
     "githubId": null
   },
-  "historyCount": 1626,
+  "historyCount": 1647,
   "storage": {
     "shared": true,
     "github": true,
     "repository": "https://github.com/trlstdin/team-noticeboard",
-    "committedVersion": 1619,
-    "commit": "9353de438cc5a9f2273eef0fbda06b7783798bc3",
-    "pending": 7
+    "committedVersion": 1626,
+    "commit": "92f65e00c8869e31f50a553d94a1de010b8474de",
+    "pending": 21
   },
-  "snapshotAt": "2026-12-02T08:30:17.465Z"
+  "snapshotAt": "2026-12-03T10:31:52.262Z"
 }

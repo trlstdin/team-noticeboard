@@ -1,0 +1,33 @@
+{
+  "id": "3c7683f8-8512-4594-b1a2-6af7fa321ce5",
+  "seq": 1633,
+  "time": "2026-12-03T07:10:41.116Z",
+  "actor": "trlstdin",
+  "actorId": "github:215798043",
+  "editor": "github:215798043",
+  "action": "task.save",
+  "repoId": "7d22d89f-9eac-410c-9b29-27f52e26d63c",
+  "visibility": "public",
+  "detail": {
+    "historyNumber": 139,
+    "repositoryUrl": "",
+    "personalRepositoryUrl": "",
+    "id": "2c9730cd-c16f-4afd-a135-a99beeb79c2d",
+    "repoId": "7d22d89f-9eac-410c-9b29-27f52e26d63c",
+    "title": "把投屏模块升级成uu远控",
+    "body": "",
+    "proposer": "trlstdin",
+    "assignee": "",
+    "host": "",
+    "finisher": "",
+    "column": 6,
+    "rank": -1796281841116,
+    "createdAt": "2026-12-03T07:10:41.116Z",
+    "updatedAt": "2026-12-03T07:10:41.116Z",
+    "proposerId": 215798043,
+    "assigneeId": null,
+    "revision": 1
+  },
+  "previousHash": "2052fea2e6969c64796e03663847c596661e73a0810b000b37e9a1043b2df06a",
+  "hash": "69db8e914d82f5d5bc4421c319faccf6975b9265c54df69e474a5eadadf68b52"
+}
